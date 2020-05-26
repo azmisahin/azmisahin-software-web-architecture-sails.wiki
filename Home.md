@@ -32,10 +32,10 @@
   </a>
   <a
     title="DeepScan Analizi"
-    href="https://deepscan.io/dashboard#view=project&tid=9320&pid=11619&bid=174939">
+    href="https://deepscan.io/dashboard#view=project&tid=9320&pid=11890&bid=177791">
     <img
       alt="DeepScan Analizi"
-      src="https://deepscan.io/api/teams/9320/projects/11619/branches/174939/badge/grade.svg">
+      src="img src="https://deepscan.io/api/teams/9320/projects/11890/branches/177791/badge/grade.svgg">
   </a>
   <a
     title="Kod İncelemesi"
