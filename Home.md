@@ -35,7 +35,7 @@
     href="https://deepscan.io/dashboard#view=project&tid=9320&pid=11890&bid=177791">
     <img
       alt="DeepScan Analizi"
-      src="img src="https://deepscan.io/api/teams/9320/projects/11890/branches/177791/badge/grade.svgg">
+      src="img src="https://deepscan.io/api/teams/9320/projects/11890/branches/177791/badge/grade.svg">
   </a>
   <a
     title="Kod İncelemesi"
