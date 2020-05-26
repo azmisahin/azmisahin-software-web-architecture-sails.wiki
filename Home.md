@@ -13,13 +13,6 @@
       alt="Travis CI"
       src="https://travis-ci.com/azmisahin/azmisahin-software-web-architecture-sails.svg">
   </a>
-  <a
-    title="Azure Pipeline"
-    href="https://dev.azure.com/azmisahin-github/azmisahin-software-web-architecture-sails/_build">
-    <img
-      alt="Azure Pipeline"
-      src="https://dev.azure.com/azmisahin-github/azmisahin-software-web-architecture-sails/_apis/build/status/azmisahin.azmisahin-software-web-architecture-sails">
-  </a>
 </p>
 
 <p align="center">
