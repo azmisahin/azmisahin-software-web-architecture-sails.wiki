@@ -42,7 +42,7 @@
     href="https://app.codacy.com/manual/azmisahin/azmisahin-software-web-architecture-sails?utm_source=github.com&utm_medium=referral&utm_content=azmisahin/azmisahin-software-web-architecture-sails&utm_campaign=Badge_Grade_Dashboard">
     <img
       alt="Kod İncelemesi"
-      src="https://api.codacy.com/project/badge/Grade/0119dbb1137c4b6ca1f383543f3b98cf">
+      src="https://app.codacy.com/project/badge/Grade/51567346802240fc85c16ae82a838ae9">
   </a>
 </p>
 
